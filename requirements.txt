@@ -1,0 +1,20 @@
+flask==3.0.3
+flask_sqlalchemy==3.1.1
+flask_cors==4.0.0
+psycopg2-binary==2.9.9
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.5.2
+joblib==1.4.2
+matplotlib==3.9.2
+requests==2.32.3
+gunicorn==23.0.0
+
+#How to install:
+# Run the following command in your terminal:
+# pip install -r backend/requirements.txt
+# pip install -r backend/requirements.txt --break-system-packages
+
+
+#To run the app run;
+# python backend/app.py
